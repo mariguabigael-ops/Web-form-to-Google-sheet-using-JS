@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Consultation & Analysis Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h2>Consultation & Form</h2>
+    <p>Please fill in all details before your service.</p>
+  </div>
+
+  <form id="consultationForm">
+
+    <label>Date:</label>
+    <input type="datetime-local" name="date" required>
+
+    <label>Name of Client:</label>
+    <input type="text" name="name" required>
+
+    <label>Hair Dresser:</label>
+    <input type="text" name="hairdresser" required>
+
+    <label>Service:</label>
+    <select name="service">
+      <option>Dreadlocks</option>
+      <option>Twists</option>
+      <option>Braids</option>
+      <option>Wash & Blow Dry</option>
+      <option>Relaxer</option>
+      <option>Coloring</option>
+      <option>Shaving</option>
+      <option>Other</option>
+    </select>
+
+    <label>Condition of Hair/Scalp:</label>
+    <textarea name="condition" rows="3"></textarea>
+
+    <label>Quality of Hair:</label>
+    <textarea name="quality" rows="3"></textarea>
+
+    <label>Product Used/Preferred:</label>
+    <textarea name="products" rows="3"></textarea>
+
+    <label>Hair History:</label>
+    <textarea name="history" rows="4"></textarea>
+
+    <button class="btn" type="submit">Submit Consultation</button>
+  </form>
+
+  <div id="successMessage">
+    Your consultation has been saved successfully!
+  </div>
+</div>
+
+<!-- Link JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
